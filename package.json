@@ -1,0 +1,11 @@
+{
+  "name": "aliswap",
+  "version": "1.0.0",
+  "description": "AliSwap DEX on GIWA Sepolia",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "vite": "latest"
+  }
+}
