@@ -20,3 +20,19 @@ document.getElementById("app").innerHTML = `
   <button>Swap</button>
 </div>
 `;
+document.getElementById("connectWallet").onclick = async function () {
+  if (!window.ethereum) {
+    alert("MetaMask belum terpasang");
+    return;
+  }
+
+  try {
+    const accounts = await window.ethereum.request({
+      method: "eth_requestAccounts"
+    });
+
+    alert("Wallet terhubung: " + accounts[0]);
+  } catch (error) {
+    alert("Koneksi dibatalkan");
+  }
+};
